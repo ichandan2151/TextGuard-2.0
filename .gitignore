@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js build
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Model weights (too large for git — stored on Modal Volume)
+han_ce_weights.pt
+
+# Tokenizer (stored on Modal Volume)
+tokenizer/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
